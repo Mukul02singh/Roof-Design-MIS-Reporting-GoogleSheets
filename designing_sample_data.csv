@@ -1,0 +1,423 @@
+Timestamp (added for tracking),File Address (dummy ID),Designer Name,File Type,Image Selected,Why did you select Nearmap?,Was queue imagery changed?,If queue imagery was changed then what was the reason?,File Status,Hold Reason (sample categories),With whom you discussed this hold?,AI Tool Used?,Did you use or attempt to use any 3D imagery?
+2026-11-02 10:40:00,File_011,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 10:50:00,File_001,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 11:30:00,File_009,Designer_06,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 11:35:00,File_003,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 11:55:00,File_014,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 12:05:00,File_007,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 12:30:00,File_017,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 12:50:00,File_013,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 13:15:00,File_018,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 13:35:00,File_008,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 13:40:00,File_005,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 13:40:00,File_006,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 13:40:00,File_012,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 15:25:00,File_004,Designer_04,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-02 15:25:00,File_016,Designer_01,Revision (sample),Nearmap,Clearer image quality,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 16:30:00,File_020,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 16:40:00,File_002,Designer_01,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-02 17:10:00,File_010,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 17:30:00,File_015,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-02 17:40:00,File_019,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 09:00:00,File_036,Designer_05,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 09:45:00,File_022,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 10:10:00,File_039,Designer_06,Fresh,Nearmap,Clearer image quality,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 10:15:00,File_028,Designer_07,Revision (sample),Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 11:20:00,File_026,Designer_02,Fresh,Nearmap,,No,,Hold,,Team Lead,Yes,I did not use 3D Imagery
+2026-11-03 11:20:00,File_029,Designer_05,Revision (sample),Vexcel,,Yes,Better imagery available,Completed,,,No,I did not use 3D Imagery
+2026-11-03 12:05:00,File_024,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 12:40:00,File_011,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 13:15:00,File_025,Designer_03,Fresh,Nearmap,Clearer image quality,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 13:50:00,File_023,Designer_04,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 13:50:00,File_038,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 14:55:00,File_034,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 15:05:00,File_040,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 15:45:00,File_021,Designer_07,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 15:55:00,File_037,Designer_01,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 16:20:00,File_030,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 16:25:00,File_033,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 16:35:00,File_027,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 16:35:00,File_032,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-03 16:40:00,File_035,Designer_02,Fresh,Nearmap,Clearer image quality,No,,Hold,,Reviewer,Yes,I did not use 3D Imagery
+2026-11-03 17:25:00,File_031,Designer_01,Revision (sample),Nearmap,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 09:10:00,File_043,Designer_08,Fresh,Vexcel,,Yes,Queue imagery was outdated,Hold,Missing imagery,Team Lead,Yes,I did not use 3D Imagery
+2026-11-04 09:25:00,File_050,Designer_04,Fresh,Nearmap,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 09:30:00,File_055,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 10:35:00,File_044,Designer_06,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-04 10:55:00,File_056,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 11:50:00,File_051,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 11:50:00,File_058,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 12:45:00,File_042,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 14:00:00,File_060,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 14:40:00,File_041,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 14:50:00,File_046,Designer_06,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-04 14:50:00,File_053,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 15:05:00,File_048,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 15:55:00,File_047,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 16:00:00,File_059,Designer_08,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 16:40:00,File_049,Designer_06,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-04 16:55:00,File_045,Designer_01,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 16:55:00,File_057,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 17:05:00,File_054,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-04 17:30:00,File_052,Designer_01,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 09:20:00,File_080,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 10:30:00,File_069,Designer_02,Revision (sample),Vexcel,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 11:00:00,File_062,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 12:15:00,File_077,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 13:00:00,File_074,Designer_03,Fresh,Vexcel,,No,,Hold,Missing imagery,Manager,No,I did not use 3D Imagery
+2026-11-05 13:20:00,File_072,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,Used 3D Imagery (sample flag)
+2026-11-05 13:30:00,File_079,Designer_01,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 13:35:00,File_066,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 13:55:00,File_078,Designer_04,Fresh,Nearmap,Latest imagery available,No,,Hold,Client confirmation pending,Team Lead,Yes,I did not use 3D Imagery
+2026-11-05 14:20:00,File_076,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 14:50:00,File_070,Designer_03,Fresh,Nearmap,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 15:15:00,File_067,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 15:25:00,File_068,Designer_01,Fresh,Nearmap,Clearer image quality,No,,Hold,Client confirmation pending,Team Lead,Yes,I did not use 3D Imagery
+2026-11-05 15:25:00,File_073,Designer_05,Fresh,Vexcel,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 16:15:00,File_063,Designer_03,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 16:20:00,File_075,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 16:25:00,File_061,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 16:55:00,File_071,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 17:10:00,File_064,Designer_01,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-05 17:20:00,File_065,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 09:00:00,File_086,Designer_08,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 09:05:00,File_094,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 09:35:00,File_081,Designer_08,Revision (sample),Nearmap,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 10:00:00,File_095,Designer_05,Fresh,Nearmap,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 10:10:00,File_100,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 10:15:00,File_099,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 10:40:00,File_083,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 10:40:00,File_088,Designer_07,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 10:40:00,File_089,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 11:10:00,File_091,Designer_08,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 12:30:00,File_084,Designer_01,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 13:15:00,File_093,Designer_06,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 14:10:00,File_092,Designer_01,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-06 15:25:00,File_090,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 15:40:00,File_082,Designer_04,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-06 16:40:00,File_098,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 17:10:00,File_087,Designer_03,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 17:10:00,File_096,Designer_06,Fresh,Nearmap,Latest imagery available,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 17:50:00,File_085,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-06 17:55:00,File_097,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 09:15:00,File_116,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 09:55:00,File_101,Designer_05,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 10:20:00,File_106,Designer_07,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 11:00:00,File_112,Designer_08,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 11:25:00,File_117,Designer_01,Revision (sample),Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 11:50:00,File_102,Designer_01,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 13:05:00,File_119,Designer_03,Fresh,Nearmap,Other imagery was shaded,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 13:10:00,File_118,Designer_02,Fresh,Nearmap,Clearer image quality,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-09 13:35:00,File_114,Designer_05,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 13:50:00,File_104,Designer_03,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 14:05:00,File_113,Designer_05,Fresh,Nearmap,,No,,Hold,Client confirmation pending,Reviewer,Yes,I did not use 3D Imagery
+2026-11-09 14:25:00,File_111,Designer_02,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 14:40:00,File_105,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 15:05:00,File_103,Designer_08,Fresh,Nearmap,Other imagery was shaded,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 15:15:00,File_108,Designer_08,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 15:20:00,File_107,Designer_02,Revision (sample),Vexcel,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 16:15:00,File_109,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 16:40:00,File_115,Designer_04,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 16:55:00,File_110,Designer_02,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-09 16:55:00,File_120,Designer_05,Fresh,Vexcel,,Yes,Better imagery available,Hold,Client confirmation pending,Manager,Yes,I did not use 3D Imagery
+2026-11-10 09:20:00,File_134,Designer_01,Fresh,Nearmap,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 09:20:00,File_138,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 09:50:00,File_128,Designer_05,Fresh,Nearmap,,No,,Hold,Client confirmation pending,Manager,Yes,I did not use 3D Imagery
+2026-11-10 10:05:00,File_124,Designer_05,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 10:20:00,File_136,Designer_04,Fresh,Vexcel,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 11:05:00,File_139,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 12:20:00,File_127,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 12:50:00,File_140,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 12:55:00,File_137,Designer_03,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 13:05:00,File_122,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 13:50:00,File_121,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 14:20:00,File_126,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 14:55:00,File_135,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 15:00:00,File_125,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 15:45:00,File_132,Designer_01,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 15:50:00,File_130,Designer_06,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 16:20:00,File_129,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 16:45:00,File_123,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 17:10:00,File_131,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-10 17:15:00,File_133,Designer_04,Fresh,Vexcel,,No,,Hold,Imagery unclear,Manager,Yes,I did not use 3D Imagery
+2026-11-11 10:10:00,File_147,Designer_06,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 10:35:00,File_143,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 10:35:00,File_158,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 11:45:00,File_159,Designer_03,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 12:40:00,File_150,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 13:35:00,File_144,Designer_05,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 14:00:00,File_152,Designer_06,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 14:15:00,File_156,Designer_03,Fresh,Nearmap,Other imagery was shaded,Yes,Queue imagery was unclear,Hold,Complex roof structure,Reviewer,Yes,I did not use 3D Imagery
+2026-11-11 14:30:00,File_149,Designer_07,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-11 14:30:00,File_155,Designer_04,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 14:35:00,File_154,Designer_05,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 15:30:00,File_151,Designer_04,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 15:50:00,File_145,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 16:55:00,File_142,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 17:00:00,File_160,Designer_06,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 17:05:00,File_153,Designer_07,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 17:30:00,File_148,Designer_02,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 17:45:00,File_157,Designer_08,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 17:50:00,File_141,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-11 17:55:00,File_146,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 09:25:00,File_180,Designer_02,Fresh,Vexcel,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 09:45:00,File_161,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 10:15:00,File_171,Designer_07,Fresh,Nearmap,Latest imagery available,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-12 10:55:00,File_162,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 11:00:00,File_175,Designer_03,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 11:35:00,File_168,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 11:40:00,File_178,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 12:10:00,File_177,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 12:35:00,File_166,Designer_03,Revision (sample),Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 13:55:00,File_163,Designer_05,Revision (sample),Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 14:30:00,File_179,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 15:15:00,File_167,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 16:05:00,File_170,Designer_08,Fresh,Nearmap,Clearer image quality,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-12 16:15:00,File_174,Designer_01,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 16:20:00,File_169,Designer_08,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 16:50:00,File_165,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 17:05:00,File_176,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 17:10:00,File_172,Designer_07,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 17:20:00,File_164,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-12 17:25:00,File_173,Designer_06,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 09:50:00,File_189,Designer_02,Revision (sample),Vexcel,,No,,Completed,,,Yes,Used 3D Imagery (sample flag)
+2026-11-13 10:20:00,File_200,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 10:55:00,File_184,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 11:00:00,File_191,Designer_08,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 11:05:00,File_183,Designer_08,Fresh,Vexcel,,No,,Hold,Address mismatch,Team Lead,Yes,I did not use 3D Imagery
+2026-11-13 11:10:00,File_196,Designer_02,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 11:55:00,File_194,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 12:10:00,File_185,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 12:10:00,File_190,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 12:20:00,File_193,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 13:00:00,File_187,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 13:00:00,File_195,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 13:45:00,File_182,Designer_08,Fresh,Nearmap,Other imagery was shaded,No,,Hold,Imagery unclear,Team Lead,Yes,I did not use 3D Imagery
+2026-11-13 13:50:00,File_188,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 14:40:00,File_198,Designer_02,Fresh,Nearmap,Clearer image quality,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 15:05:00,File_181,Designer_06,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 15:55:00,File_199,Designer_03,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 16:45:00,File_192,Designer_05,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 17:05:00,File_197,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-13 17:15:00,File_186,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 09:10:00,File_208,Designer_08,Fresh,Nearmap,,Yes,Queue imagery was unclear,Completed,,,No,I did not use 3D Imagery
+2026-11-16 09:45:00,File_220,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 10:10:00,File_215,Designer_08,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 10:35:00,File_204,Designer_02,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 10:40:00,File_201,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 11:05:00,File_214,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 12:10:00,File_217,Designer_08,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 12:30:00,File_212,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 12:40:00,File_213,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 13:05:00,File_219,Designer_05,Fresh,Nearmap,Clearer image quality,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 13:10:00,File_202,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 13:35:00,File_218,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,Used 3D Imagery (sample flag)
+2026-11-16 13:55:00,File_210,Designer_03,Revision (sample),Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 14:30:00,File_216,Designer_05,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 15:25:00,File_206,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 16:10:00,File_211,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 16:30:00,File_205,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 16:45:00,File_203,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-16 16:55:00,File_209,Designer_03,Fresh,Nearmap,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-16 17:30:00,File_207,Designer_07,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 09:30:00,File_225,Designer_04,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 10:15:00,File_233,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,Used 3D Imagery (sample flag)
+2026-11-17 10:15:00,File_240,Designer_08,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 10:20:00,File_239,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 10:25:00,File_236,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 11:15:00,File_229,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 12:35:00,File_232,Designer_01,Fresh,Nearmap,Clearer image quality,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 12:40:00,File_201,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 13:15:00,File_230,Designer_03,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-17 13:40:00,File_221,Designer_06,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 13:45:00,File_235,Designer_06,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 14:05:00,File_237,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 14:10:00,File_238,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 14:25:00,File_228,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 14:30:00,File_223,Designer_01,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 15:05:00,File_234,Designer_04,Fresh,Vexcel,,No,,Hold,Address mismatch,Team Lead,Yes,I did not use 3D Imagery
+2026-11-17 16:35:00,File_224,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 16:40:00,File_231,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 16:50:00,File_226,Designer_01,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 17:40:00,File_222,Designer_08,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-17 17:45:00,File_227,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 09:10:00,File_245,Designer_03,Revision (sample),Nearmap,Clearer image quality,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 09:20:00,File_259,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 09:25:00,File_246,Designer_04,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 10:40:00,File_250,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 12:05:00,File_254,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 12:15:00,File_255,Designer_07,Fresh,Vexcel,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 12:45:00,File_242,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 14:00:00,File_260,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 14:30:00,File_244,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 15:20:00,File_252,Designer_01,Revision (sample),Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-18 15:30:00,File_249,Designer_02,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 15:35:00,File_251,Designer_04,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-18 15:45:00,File_248,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 15:55:00,File_256,Designer_08,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 16:15:00,File_241,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 16:25:00,File_258,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 16:35:00,File_243,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 17:30:00,File_257,Designer_04,Fresh,Nearmap,Latest imagery available,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 17:35:00,File_247,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-18 17:55:00,File_253,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 10:05:00,File_271,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 10:15:00,File_280,Designer_05,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 11:10:00,File_268,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 11:55:00,File_277,Designer_08,Revision (sample),Vexcel,,No,,Hold,Address mismatch,Team Lead,Yes,I did not use 3D Imagery
+2026-11-19 12:50:00,File_262,Designer_05,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 13:05:00,File_265,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 13:15:00,File_273,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 13:30:00,File_279,Designer_01,Fresh,Nearmap,Other imagery was shaded,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 14:05:00,File_276,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 14:10:00,File_270,Designer_04,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 14:35:00,File_267,Designer_03,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 14:35:00,File_274,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 15:00:00,File_266,Designer_03,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 15:20:00,File_261,Designer_07,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-19 15:35:00,File_272,Designer_06,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 16:40:00,File_278,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 16:55:00,File_264,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 17:00:00,File_263,Designer_05,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 17:20:00,File_269,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-19 17:40:00,File_275,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 09:15:00,File_291,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 09:30:00,File_287,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 09:35:00,File_288,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 09:55:00,File_299,Designer_04,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 10:05:00,File_292,Designer_04,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-20 10:10:00,File_293,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 10:20:00,File_294,Designer_01,Fresh,Nearmap,Clearer image quality,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 12:35:00,File_300,Designer_07,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 13:25:00,File_289,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 13:50:00,File_281,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 13:55:00,File_284,Designer_05,Fresh,Nearmap,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-20 14:20:00,File_295,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 14:45:00,File_290,Designer_05,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 14:45:00,File_297,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 14:50:00,File_282,Designer_04,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 15:05:00,File_286,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 16:55:00,File_296,Designer_06,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 17:00:00,File_298,Designer_02,Fresh,Nearmap,,Yes,Queue imagery was unclear,Completed,,,Yes,Used 3D Imagery (sample flag)
+2026-11-20 17:05:00,File_283,Designer_03,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-20 17:45:00,File_285,Designer_05,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 09:25:00,File_303,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 09:50:00,File_302,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 10:55:00,File_301,Designer_06,Revision (sample),Nearmap,Clearer image quality,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 12:20:00,File_308,Designer_01,Fresh,Nearmap,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-23 12:30:00,File_310,Designer_01,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 12:35:00,File_319,Designer_05,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-23 12:45:00,File_307,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 12:45:00,File_317,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 13:50:00,File_304,Designer_02,Fresh,Nearmap,Latest imagery available,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 13:50:00,File_316,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 14:00:00,File_315,Designer_04,Fresh,Nearmap,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-23 14:10:00,File_312,Designer_03,Revision (sample),Vexcel,,Yes,Queue imagery was outdated,Completed,,,No,I did not use 3D Imagery
+2026-11-23 14:25:00,File_314,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 14:50:00,File_305,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 15:25:00,File_318,Designer_01,Fresh,Nearmap,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-23 15:35:00,File_313,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 16:20:00,File_306,Designer_03,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 16:50:00,File_311,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 17:55:00,File_309,Designer_01,Revision (sample),Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-23 17:55:00,File_320,Designer_05,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 09:30:00,File_323,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 10:05:00,File_327,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 10:20:00,File_332,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 10:25:00,File_331,Designer_05,Revision (sample),Nearmap,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-24 10:30:00,File_334,Designer_05,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 11:30:00,File_321,Designer_03,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 12:15:00,File_336,Designer_02,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 12:20:00,File_324,Designer_08,Fresh,Vexcel,,No,,Hold,Missing imagery,Reviewer,Yes,I did not use 3D Imagery
+2026-11-24 12:20:00,File_329,Designer_06,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 12:40:00,File_338,Designer_01,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 12:45:00,File_335,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 13:50:00,File_326,Designer_05,Revision (sample),Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 14:55:00,File_328,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 15:05:00,File_333,Designer_03,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 15:20:00,File_322,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 16:25:00,File_337,Designer_03,Revision (sample),Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 17:05:00,File_340,Designer_06,Fresh,Nearmap,Clearer image quality,No,,Hold,Address mismatch,Team Lead,No,I did not use 3D Imagery
+2026-11-24 17:30:00,File_339,Designer_04,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 17:40:00,File_325,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-24 17:55:00,File_330,Designer_04,Revision (sample),Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-25 09:00:00,File_343,Designer_01,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 09:25:00,File_341,Designer_03,Fresh,Nearmap,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 09:45:00,File_351,Designer_02,Revision (sample),Nearmap,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 10:00:00,File_358,Designer_08,Revision (sample),Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-25 10:05:00,File_355,Designer_03,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 10:35:00,File_353,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 10:50:00,File_352,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 11:50:00,File_342,Designer_06,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 12:05:00,File_357,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 12:15:00,File_348,Designer_01,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 12:30:00,File_347,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 14:05:00,File_345,Designer_02,Revision (sample),Nearmap,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 14:35:00,File_349,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 14:50:00,File_344,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 15:20:00,File_356,Designer_08,Fresh,Nearmap,Latest imagery available,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 16:30:00,File_359,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 16:55:00,File_346,Designer_08,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 17:05:00,File_360,Designer_01,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 17:45:00,File_350,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-25 17:45:00,File_354,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 09:25:00,File_365,Designer_06,Fresh,Nearmap,Clearer image quality,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-26 09:25:00,File_367,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 09:30:00,File_369,Designer_06,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-26 09:45:00,File_376,Designer_04,Fresh,Nearmap,Latest imagery available,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 11:30:00,File_377,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 11:40:00,File_362,Designer_07,Fresh,Nearmap,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 12:00:00,File_361,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 12:55:00,File_363,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 13:00:00,File_379,Designer_01,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 13:05:00,File_370,Designer_07,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 13:10:00,File_380,Designer_03,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 13:20:00,File_378,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 14:00:00,File_375,Designer_07,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 14:40:00,File_371,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 14:45:00,File_366,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 15:05:00,File_368,Designer_02,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 15:30:00,File_364,Designer_01,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 15:30:00,File_374,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 17:05:00,File_373,Designer_01,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-26 17:15:00,File_372,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 09:05:00,File_399,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 09:25:00,File_390,Designer_05,Revision (sample),Nearmap,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 09:55:00,File_392,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 10:45:00,File_388,Designer_07,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 11:15:00,File_383,Designer_03,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 11:30:00,File_387,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 12:10:00,File_396,Designer_06,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 13:05:00,File_394,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 13:45:00,File_395,Designer_07,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 13:50:00,File_389,Designer_01,Fresh,Nearmap,Other imagery was shaded,No,,Hold,Client confirmation pending,Team Lead,Yes,I did not use 3D Imagery
+2026-11-27 13:50:00,File_393,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 14:15:00,File_386,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 14:40:00,File_398,Designer_08,Revision (sample),Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 15:00:00,File_384,Designer_03,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 15:05:00,File_385,Designer_07,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 15:40:00,File_400,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 15:55:00,File_391,Designer_05,Fresh,Vexcel,,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 17:00:00,File_381,Designer_03,Fresh,Nearmap,,Yes,Queue imagery was outdated,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 17:15:00,File_397,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-27 17:55:00,File_382,Designer_04,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 09:10:00,File_416,Designer_06,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 10:55:00,File_408,Designer_01,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 11:00:00,File_407,Designer_02,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 11:05:00,File_417,Designer_03,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 11:15:00,File_420,Designer_02,Fresh,Vexcel,,Yes,Queue imagery was unclear,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 12:30:00,File_406,Designer_06,Revision (sample),Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 12:30:00,File_413,Designer_04,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 13:05:00,File_412,Designer_04,Fresh,Vexcel,,No,,Completed,,,No,I did not use 3D Imagery
+2026-11-30 14:10:00,File_414,Designer_04,Fresh,Nearmap,Clearer image quality,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 14:50:00,File_405,Designer_07,Revision (sample),Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 15:25:00,File_403,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 15:30:00,File_402,Designer_04,Fresh,Nearmap,Other imagery was shaded,Yes,Better imagery available,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 15:50:00,File_411,Designer_02,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 16:10:00,File_410,Designer_07,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 16:15:00,File_419,Designer_05,Revision (sample),Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 16:30:00,File_404,Designer_08,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 16:30:00,File_418,Designer_02,Fresh,Nearmap,Other imagery was shaded,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 16:45:00,File_401,Designer_01,Fresh,Nearmap,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 17:25:00,File_409,Designer_05,Fresh,Vexcel,,No,,Completed,,,Yes,I did not use 3D Imagery
+2026-11-30 17:30:00,File_415,Designer_04,Fresh,Nearmap,Latest imagery available,No,,Completed,,,Yes,I did not use 3D Imagery

@@ -1,0 +1,314 @@
+Timestamp,File Shift Date,Checker Name,File Address (dummy ID),Designer Name,File Type,Which Imagery was selected?,Was queue imagery changed?,"If queue imagery was changed, then how many times?",File Pass/Fail,Failed Reasons (sample categories),File Status,Hold Reason (sample categories),Remark
+2026-11-02 15:50:00,2026-11-02 00:00:00,Checker_02,File_001,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-02 17:35:00,2026-11-02 00:00:00,Checker_02,File_003,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-03 09:00:00,2026-11-03 00:00:00,Checker_02,File_004,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-03 09:15:00,2026-11-03 00:00:00,Checker_03,File_011,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-03 11:15:00,2026-11-03 00:00:00,Checker_02,File_012,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-03 12:15:00,2026-11-03 00:00:00,Checker_03,File_018,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-03 13:25:00,2026-11-03 00:00:00,Checker_03,File_016,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-03 13:30:00,2026-11-03 00:00:00,Checker_02,File_009,Designer_06,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-03 14:00:00,2026-11-03 00:00:00,Checker_03,File_005,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-03 15:45:00,2026-11-03 00:00:00,Checker_03,File_022,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-03 16:10:00,2026-11-03 00:00:00,Checker_02,File_039,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-03 17:30:00,2026-11-03 00:00:00,Checker_03,File_017,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-03 18:05:00,2026-11-03 00:00:00,Checker_02,File_024,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-03 18:20:00,2026-11-03 00:00:00,Checker_03,File_029,Designer_05,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-04 09:00:00,2026-11-04 00:00:00,Checker_02,File_007,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-04 09:15:00,2026-11-04 00:00:00,Checker_01,File_010,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 09:15:00,2026-11-04 00:00:00,Checker_02,File_027,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 09:15:00,2026-11-04 00:00:00,Checker_02,File_036,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 09:30:00,2026-11-04 00:00:00,Checker_01,File_019,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 09:30:00,2026-11-04 00:00:00,Checker_02,File_038,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 09:45:00,2026-11-04 00:00:00,Checker_01,File_020,Designer_01,Fresh,Nearmap,Yes,1,Pass,,Completed,,
+2026-11-04 10:45:00,2026-11-04 00:00:00,Checker_02,File_002,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-04 11:15:00,2026-11-04 00:00:00,Checker_01,File_031,Designer_01,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-04 12:15:00,2026-11-04 00:00:00,Checker_02,File_023,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 12:30:00,2026-11-04 00:00:00,Checker_02,File_021,Designer_07,Revision (sample),Vexcel,Yes,1,Pass,,Completed,,
+2026-11-04 12:30:00,2026-11-04 00:00:00,Checker_03,File_040,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-04 13:15:00,2026-11-04 00:00:00,Checker_01,File_025,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-04 14:30:00,2026-11-04 00:00:00,Checker_03,File_028,Designer_07,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-05 09:00:00,2026-11-05 00:00:00,Checker_01,File_034,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-05 09:00:00,2026-11-05 00:00:00,Checker_02,File_048,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-05 09:30:00,2026-11-05 00:00:00,Checker_03,File_037,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-05 09:30:00,2026-11-05 00:00:00,Checker_01,File_050,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-05 09:45:00,2026-11-05 00:00:00,Checker_01,File_030,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-05 10:30:00,2026-11-05 00:00:00,Checker_03,File_055,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-05 10:45:00,2026-11-05 00:00:00,Checker_01,File_053,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-05 12:15:00,2026-11-05 00:00:00,Checker_02,File_054,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-05 12:30:00,2026-11-05 00:00:00,Checker_02,File_060,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-05 13:45:00,2026-11-05 00:00:00,Checker_03,File_057,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-05 14:15:00,2026-11-05 00:00:00,Checker_01,File_056,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-05 14:30:00,2026-11-05 00:00:00,Checker_02,File_051,Designer_06,Fresh,Nearmap,No,,Fail,,Completed,,
+2026-11-06 09:00:00,2026-11-06 00:00:00,Checker_02,File_052,Designer_01,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-06 09:15:00,2026-11-06 00:00:00,Checker_01,File_049,Designer_06,Fresh,Nearmap,Yes,1,,,Hold,,
+2026-11-06 09:15:00,2026-11-06 00:00:00,Checker_03,File_072,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-06 09:30:00,2026-11-06 00:00:00,Checker_03,File_045,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-06 09:30:00,2026-11-06 00:00:00,Checker_01,File_075,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-06 10:15:00,2026-11-06 00:00:00,Checker_01,File_076,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-06 10:15:00,2026-11-06 00:00:00,Checker_01,File_077,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-06 11:00:00,2026-11-06 00:00:00,Checker_02,File_047,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-06 11:15:00,2026-11-06 00:00:00,Checker_01,File_067,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-06 11:30:00,2026-11-06 00:00:00,Checker_01,File_058,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-06 12:30:00,2026-11-06 00:00:00,Checker_03,File_070,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-06 13:00:00,2026-11-06 00:00:00,Checker_01,File_086,Designer_08,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-06 13:30:00,2026-11-06 00:00:00,Checker_01,File_071,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-06 16:00:00,2026-11-06 00:00:00,Checker_02,File_095,Designer_05,Fresh,Vexcel,No,,Fail,Missing roof facet,Completed,,Design and slope checked
+2026-11-06 18:45:00,2026-11-06 00:00:00,Checker_01,File_066,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-09 09:00:00,2026-11-09 00:00:00,Checker_01,File_065,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 09:30:00,2026-11-09 00:00:00,Checker_01,File_062,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 10:00:00,2026-11-09 00:00:00,Checker_01,File_088,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 10:15:00,2026-11-09 00:00:00,Checker_01,File_069,Designer_02,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-09 10:45:00,2026-11-09 00:00:00,Checker_03,File_091,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 11:00:00,2026-11-09 00:00:00,Checker_03,File_073,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-09 11:00:00,2026-11-09 00:00:00,Checker_03,File_092,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-09 11:15:00,2026-11-09 00:00:00,Checker_03,File_063,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 11:15:00,2026-11-09 00:00:00,Checker_03,File_064,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 11:15:00,2026-11-09 00:00:00,Checker_02,File_084,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-09 11:30:00,2026-11-09 00:00:00,Checker_03,File_090,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-09 13:15:00,2026-11-09 00:00:00,Checker_01,File_087,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-09 14:15:00,2026-11-09 00:00:00,Checker_01,File_081,Designer_08,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-09 14:15:00,2026-11-09 00:00:00,Checker_01,File_094,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-09 14:45:00,2026-11-09 00:00:00,Checker_02,File_093,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-09 18:15:00,2026-11-09 00:00:00,Checker_03,File_082,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-10 09:00:00,2026-11-10 00:00:00,Checker_01,File_096,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-10 09:15:00,2026-11-10 00:00:00,Checker_01,File_100,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-10 09:15:00,2026-11-10 00:00:00,Checker_03,File_108,Designer_08,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-10 09:30:00,2026-11-10 00:00:00,Checker_02,File_103,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-10 09:30:00,2026-11-10 00:00:00,Checker_01,File_105,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-10 10:00:00,2026-11-10 00:00:00,Checker_01,File_112,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-10 10:15:00,2026-11-10 00:00:00,Checker_02,File_089,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-10 10:45:00,2026-11-10 00:00:00,Checker_01,File_104,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-10 11:00:00,2026-11-10 00:00:00,Checker_01,File_101,Designer_05,Revision (sample),Nearmap,No,,,,Hold,Client confirmation pending,
+2026-11-10 11:00:00,2026-11-10 00:00:00,Checker_01,File_107,Designer_02,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-10 11:45:00,2026-11-10 00:00:00,Checker_01,File_097,Designer_04,Fresh,Vexcel,No,,Fail,Missing roof facet,Completed,,
+2026-11-10 12:00:00,2026-11-10 00:00:00,Checker_02,File_102,Designer_01,Revision (sample),Nearmap,No,,Fail,Imagery mismatch,Completed,,
+2026-11-10 12:00:00,2026-11-10 00:00:00,Checker_01,File_119,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-10 12:30:00,2026-11-10 00:00:00,Checker_01,File_109,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-10 16:00:00,2026-11-10 00:00:00,Checker_02,File_106,Designer_07,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-10 16:10:00,2026-11-10 00:00:00,Checker_01,File_118,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-10 17:15:00,2026-11-10 00:00:00,Checker_02,File_117,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-10 17:30:00,2026-11-10 00:00:00,Checker_02,File_116,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-11 09:15:00,2026-11-11 00:00:00,Checker_03,File_111,Designer_02,Fresh,Nearmap,Yes,1,Pass,,Completed,,
+2026-11-11 11:00:00,2026-11-11 00:00:00,Checker_01,File_132,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-11 12:00:00,2026-11-11 00:00:00,Checker_03,File_124,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-11 12:00:00,2026-11-11 00:00:00,Checker_01,File_135,Designer_01,Fresh,Vexcel,Yes,2,Pass,,Completed,,
+2026-11-11 12:15:00,2026-11-11 00:00:00,Checker_03,File_126,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-11 13:05:00,2026-11-11 00:00:00,Checker_01,File_122,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-11 14:15:00,2026-11-11 00:00:00,Checker_03,File_129,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-11 14:20:00,2026-11-11 00:00:00,Checker_01,File_127,Designer_01,Fresh,Nearmap,Yes,1,Pass,,Completed,,
+2026-11-11 14:50:00,2026-11-11 00:00:00,Checker_03,File_140,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-11 16:45:00,2026-11-11 00:00:00,Checker_02,File_159,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-11 17:30:00,2026-11-11 00:00:00,Checker_01,File_138,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-11 17:45:00,2026-11-11 00:00:00,Checker_03,File_123,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 09:00:00,2026-11-12 00:00:00,Checker_01,File_155,Designer_04,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-12 09:15:00,2026-11-12 00:00:00,Checker_03,File_130,Designer_06,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-12 09:30:00,2026-11-12 00:00:00,Checker_01,File_131,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-12 09:45:00,2026-11-12 00:00:00,Checker_02,File_143,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-12 11:30:00,2026-11-12 00:00:00,Checker_01,File_145,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 12:15:00,2026-11-12 00:00:00,Checker_03,File_146,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 12:30:00,2026-11-12 00:00:00,Checker_01,File_152,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 13:35:00,2026-11-12 00:00:00,Checker_01,File_144,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 13:35:00,2026-11-12 00:00:00,Checker_01,File_154,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-12 14:25:00,2026-11-12 00:00:00,Checker_01,File_180,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 14:30:00,2026-11-12 00:00:00,Checker_01,File_149,Designer_07,Fresh,Nearmap,No,,,,Hold,Imagery unclear,Design and slope checked
+2026-11-12 14:45:00,2026-11-12 00:00:00,Checker_01,File_157,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-12 17:00:00,2026-11-12 00:00:00,Checker_01,File_151,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-12 17:15:00,2026-11-12 00:00:00,Checker_01,File_142,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-12 17:55:00,2026-11-12 00:00:00,Checker_02,File_162,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-12 18:45:00,2026-11-12 00:00:00,Checker_01,File_161,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 09:00:00,2026-11-13 00:00:00,Checker_03,File_166,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-13 09:00:00,2026-11-13 00:00:00,Checker_03,File_175,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 09:15:00,2026-11-13 00:00:00,Checker_03,File_168,Designer_02,Fresh,Nearmap,No,,,,Hold,Complex roof structure,
+2026-11-13 09:15:00,2026-11-13 00:00:00,Checker_03,File_178,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 09:30:00,2026-11-13 00:00:00,Checker_03,File_153,Designer_07,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-13 09:30:00,2026-11-13 00:00:00,Checker_01,File_160,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-13 09:30:00,2026-11-13 00:00:00,Checker_02,File_179,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-13 11:00:00,2026-11-13 00:00:00,Checker_03,File_158,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 11:00:00,2026-11-13 00:00:00,Checker_03,File_164,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 11:15:00,2026-11-13 00:00:00,Checker_02,File_167,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-13 11:30:00,2026-11-13 00:00:00,Checker_03,File_141,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 11:30:00,2026-11-13 00:00:00,Checker_02,File_147,Designer_06,Revision (sample),Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-13 12:15:00,2026-11-13 00:00:00,Checker_03,File_163,Designer_05,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-13 13:00:00,2026-11-13 00:00:00,Checker_01,File_169,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 13:45:00,2026-11-13 00:00:00,Checker_01,File_172,Designer_07,Revision (sample),Nearmap,Yes,1,Pass,,Completed,,
+2026-11-13 15:15:00,2026-11-13 00:00:00,Checker_02,File_173,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-13 16:20:00,2026-11-13 00:00:00,Checker_02,File_200,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-13 17:00:00,2026-11-13 00:00:00,Checker_03,File_170,Designer_08,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-13 17:30:00,2026-11-13 00:00:00,Checker_02,File_177,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-16 09:15:00,2026-11-16 00:00:00,Checker_02,File_171,Designer_07,Fresh,Nearmap,Yes,1,Pass,,Completed,,
+2026-11-16 09:30:00,2026-11-16 00:00:00,Checker_01,File_165,Designer_08,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-16 09:30:00,2026-11-16 00:00:00,Checker_02,File_196,Designer_02,Revision (sample),Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-16 10:00:00,2026-11-16 00:00:00,Checker_01,File_185,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-16 10:30:00,2026-11-16 00:00:00,Checker_03,File_198,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-16 10:45:00,2026-11-16 00:00:00,Checker_01,File_191,Designer_08,Fresh,Vexcel,Yes,1,Fail,Incomplete design,Completed,,Design and slope checked
+2026-11-16 11:15:00,2026-11-16 00:00:00,Checker_01,File_189,Designer_02,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-16 12:15:00,2026-11-16 00:00:00,Checker_01,File_193,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-16 12:30:00,2026-11-16 00:00:00,Checker_03,File_188,Designer_01,Fresh,Nearmap,No,,Fail,Imagery mismatch,Completed,,
+2026-11-16 12:45:00,2026-11-16 00:00:00,Checker_01,File_195,Designer_05,Fresh,Nearmap,No,,Fail,Measurement error,Completed,,
+2026-11-16 14:15:00,2026-11-16 00:00:00,Checker_03,File_190,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-16 14:15:00,2026-11-16 00:00:00,Checker_01,File_194,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-16 14:30:00,2026-11-16 00:00:00,Checker_02,File_197,Designer_02,Fresh,Nearmap,Yes,2,,,Hold,Imagery unclear,
+2026-11-16 14:45:00,2026-11-16 00:00:00,Checker_02,File_184,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-16 15:30:00,2026-11-16 00:00:00,Checker_02,File_181,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-16 17:05:00,2026-11-16 00:00:00,Checker_01,File_214,Designer_08,Fresh,Vexcel,Yes,1,Pass,,Completed,,Design and slope checked
+2026-11-16 17:15:00,2026-11-16 00:00:00,Checker_02,File_187,Designer_01,Fresh,Vexcel,Yes,2,Pass,,Completed,,
+2026-11-16 18:45:00,2026-11-16 00:00:00,Checker_02,File_192,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-17 09:00:00,2026-11-17 00:00:00,Checker_01,File_213,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-17 09:00:00,2026-11-17 00:00:00,Checker_01,File_220,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-17 09:15:00,2026-11-17 00:00:00,Checker_01,File_202,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-17 09:30:00,2026-11-17 00:00:00,Checker_02,File_201,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-17 09:30:00,2026-11-17 00:00:00,Checker_03,File_212,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-17 09:45:00,2026-11-17 00:00:00,Checker_01,File_186,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-17 10:15:00,2026-11-17 00:00:00,Checker_01,File_208,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-17 14:00:00,2026-11-17 00:00:00,Checker_01,File_206,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-17 14:00:00,2026-11-17 00:00:00,Checker_01,File_216,Designer_05,Revision (sample),Vexcel,Yes,1,Pass,,Completed,,
+2026-11-17 14:30:00,2026-11-17 00:00:00,Checker_03,File_210,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-17 16:30:00,2026-11-17 00:00:00,Checker_02,File_205,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-18 09:15:00,2026-11-18 00:00:00,Checker_01,File_203,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-18 09:15:00,2026-11-18 00:00:00,Checker_02,File_207,Designer_07,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-18 09:15:00,2026-11-18 00:00:00,Checker_01,File_230,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-18 09:15:00,2026-11-18 00:00:00,Checker_02,File_240,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 09:30:00,2026-11-18 00:00:00,Checker_02,File_209,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 09:30:00,2026-11-18 00:00:00,Checker_01,File_218,Designer_04,Fresh,Nearmap,No,,Fail,Measurement error,Completed,,Design and slope checked
+2026-11-18 10:00:00,2026-11-18 00:00:00,Checker_02,File_236,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-18 10:10:00,2026-11-18 00:00:00,Checker_03,File_211,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-18 11:30:00,2026-11-18 00:00:00,Checker_03,File_235,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 12:00:00,2026-11-18 00:00:00,Checker_01,File_227,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 12:35:00,2026-11-18 00:00:00,Checker_03,File_232,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 13:20:00,2026-11-18 00:00:00,Checker_02,File_259,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 14:30:00,2026-11-18 00:00:00,Checker_02,File_229,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 15:40:00,2026-11-18 00:00:00,Checker_01,File_250,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 17:00:00,2026-11-18 00:00:00,Checker_03,File_224,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-18 18:10:00,2026-11-18 00:00:00,Checker_01,File_245,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-19 09:00:00,2026-11-19 00:00:00,Checker_01,File_228,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-19 09:00:00,2026-11-19 00:00:00,Checker_01,File_238,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-19 09:15:00,2026-11-19 00:00:00,Checker_01,File_222,Designer_08,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-19 09:30:00,2026-11-19 00:00:00,Checker_03,File_237,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-19 09:30:00,2026-11-19 00:00:00,Checker_01,File_239,Designer_04,Fresh,Nearmap,No,,Fail,Missing roof facet,Completed,,
+2026-11-19 09:45:00,2026-11-19 00:00:00,Checker_03,File_255,Designer_07,Fresh,Vexcel,No,,Fail,Missing roof facet,Completed,,
+2026-11-19 10:15:00,2026-11-19 00:00:00,Checker_01,File_223,Designer_01,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-19 11:15:00,2026-11-19 00:00:00,Checker_03,File_231,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-19 14:15:00,2026-11-19 00:00:00,Checker_02,File_248,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-19 14:25:00,2026-11-19 00:00:00,Checker_02,File_258,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-19 15:30:00,2026-11-19 00:00:00,Checker_03,File_249,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-19 16:15:00,2026-11-19 00:00:00,Checker_01,File_254,Designer_02,Fresh,Vexcel,No,,Fail,Measurement error,Completed,,
+2026-11-19 17:30:00,2026-11-19 00:00:00,Checker_02,File_244,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-19 17:30:00,2026-11-19 00:00:00,Checker_02,File_256,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-20 09:00:00,2026-11-20 00:00:00,Checker_03,File_253,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 09:00:00,2026-11-20 00:00:00,Checker_03,File_268,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 09:15:00,2026-11-20 00:00:00,Checker_02,File_243,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 09:15:00,2026-11-20 00:00:00,Checker_01,File_273,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 09:30:00,2026-11-20 00:00:00,Checker_01,File_246,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 09:30:00,2026-11-20 00:00:00,Checker_02,File_247,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 09:30:00,2026-11-20 00:00:00,Checker_03,File_257,Designer_04,Fresh,Nearmap,No,,Fail,Imagery mismatch,Completed,,Design and slope checked
+2026-11-20 09:30:00,2026-11-20 00:00:00,Checker_02,File_274,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 09:30:00,2026-11-20 00:00:00,Checker_01,File_279,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,Design and slope checked
+2026-11-20 09:35:00,2026-11-20 00:00:00,Checker_01,File_251,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 09:45:00,2026-11-20 00:00:00,Checker_01,File_270,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 10:15:00,2026-11-20 00:00:00,Checker_02,File_241,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 10:15:00,2026-11-20 00:00:00,Checker_02,File_265,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 11:30:00,2026-11-20 00:00:00,Checker_03,File_276,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 11:45:00,2026-11-20 00:00:00,Checker_03,File_252,Designer_01,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-20 12:15:00,2026-11-20 00:00:00,Checker_01,File_263,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 12:45:00,2026-11-20 00:00:00,Checker_01,File_278,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-20 12:50:00,2026-11-20 00:00:00,Checker_02,File_262,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 13:00:00,2026-11-20 00:00:00,Checker_02,File_269,Designer_08,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-20 14:15:00,2026-11-20 00:00:00,Checker_01,File_291,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-20 16:20:00,2026-11-20 00:00:00,Checker_01,File_294,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-20 16:35:00,2026-11-20 00:00:00,Checker_02,File_272,Designer_06,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-20 16:45:00,2026-11-20 00:00:00,Checker_02,File_275,Designer_01,Fresh,Vexcel,No,,Fail,Imagery mismatch,Completed,,
+2026-11-20 17:00:00,2026-11-20 00:00:00,Checker_03,File_271,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 17:05:00,2026-11-20 00:00:00,Checker_01,File_292,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 17:15:00,2026-11-20 00:00:00,Checker_03,File_267,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-20 18:30:00,2026-11-20 00:00:00,Checker_03,File_287,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-23 10:15:00,2026-11-23 00:00:00,Checker_02,File_266,Designer_03,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-23 10:45:00,2026-11-23 00:00:00,Checker_01,File_261,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-23 11:15:00,2026-11-23 00:00:00,Checker_01,File_284,Designer_05,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-23 11:15:00,2026-11-23 00:00:00,Checker_01,File_288,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-23 11:15:00,2026-11-23 00:00:00,Checker_02,File_299,Designer_04,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-23 12:00:00,2026-11-23 00:00:00,Checker_03,File_286,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-23 12:30:00,2026-11-23 00:00:00,Checker_01,File_281,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-23 12:30:00,2026-11-23 00:00:00,Checker_01,File_296,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-23 13:00:00,2026-11-23 00:00:00,Checker_01,File_283,Designer_03,Revision (sample),Vexcel,No,,,,Hold,Imagery unclear,
+2026-11-23 13:45:00,2026-11-23 00:00:00,Checker_03,File_293,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-23 17:15:00,2026-11-23 00:00:00,Checker_01,File_290,Designer_05,Revision (sample),Nearmap,No,,Fail,Incorrect slope,Completed,,Design and slope checked
+2026-11-23 18:45:00,2026-11-23 00:00:00,Checker_01,File_307,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-24 09:00:00,2026-11-24 00:00:00,Checker_01,File_285,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-24 09:00:00,2026-11-24 00:00:00,Checker_02,File_295,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-24 09:00:00,2026-11-24 00:00:00,Checker_03,File_297,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-24 09:15:00,2026-11-24 00:00:00,Checker_03,File_303,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-24 09:45:00,2026-11-24 00:00:00,Checker_01,File_298,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-24 10:30:00,2026-11-24 00:00:00,Checker_01,File_316,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-24 11:00:00,2026-11-24 00:00:00,Checker_01,File_313,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-24 11:30:00,2026-11-24 00:00:00,Checker_02,File_315,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-24 13:45:00,2026-11-24 00:00:00,Checker_02,File_317,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-24 15:30:00,2026-11-24 00:00:00,Checker_01,File_321,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-24 16:25:00,2026-11-24 00:00:00,Checker_02,File_318,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-24 17:15:00,2026-11-24 00:00:00,Checker_03,File_309,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-24 17:30:00,2026-11-24 00:00:00,Checker_01,File_311,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-24 18:35:00,2026-11-24 00:00:00,Checker_01,File_319,Designer_05,Fresh,Vexcel,No,,Fail,Incomplete design,Completed,,
+2026-11-25 09:00:00,2026-11-25 00:00:00,Checker_01,File_312,Designer_03,Revision (sample),Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-25 09:15:00,2026-11-25 00:00:00,Checker_03,File_314,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-25 10:00:00,2026-11-25 00:00:00,Checker_03,File_334,Designer_05,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-25 10:15:00,2026-11-25 00:00:00,Checker_01,File_333,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-25 11:15:00,2026-11-25 00:00:00,Checker_02,File_329,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-25 11:55:00,2026-11-25 00:00:00,Checker_02,File_320,Designer_05,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-25 12:15:00,2026-11-25 00:00:00,Checker_01,File_323,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-25 13:30:00,2026-11-25 00:00:00,Checker_02,File_337,Designer_03,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-25 13:50:00,2026-11-25 00:00:00,Checker_01,File_326,Designer_05,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-25 14:30:00,2026-11-25 00:00:00,Checker_01,File_332,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-25 14:45:00,2026-11-25 00:00:00,Checker_01,File_339,Designer_04,Fresh,Nearmap,Yes,1,Pass,,Completed,,
+2026-11-25 16:50:00,2026-11-25 00:00:00,Checker_02,File_342,Designer_06,Fresh,Vexcel,Yes,2,Pass,,Completed,,
+2026-11-25 17:30:00,2026-11-25 00:00:00,Checker_02,File_322,Designer_05,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-25 17:40:00,2026-11-25 00:00:00,Checker_02,File_325,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 09:00:00,2026-11-26 00:00:00,Checker_01,File_338,Designer_01,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-26 09:00:00,2026-11-26 00:00:00,Checker_01,File_343,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 09:00:00,2026-11-26 00:00:00,Checker_01,File_348,Designer_01,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-26 09:30:00,2026-11-26 00:00:00,Checker_01,File_345,Designer_02,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-26 10:35:00,2026-11-26 00:00:00,Checker_03,File_353,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 10:45:00,2026-11-26 00:00:00,Checker_03,File_347,Designer_04,Fresh,Nearmap,Yes,1,Pass,,Completed,,
+2026-11-26 11:15:00,2026-11-26 00:00:00,Checker_01,File_335,Designer_03,Fresh,Nearmap,Yes,1,Pass,,Completed,,Design and slope checked
+2026-11-26 11:45:00,2026-11-26 00:00:00,Checker_02,File_327,Designer_02,Fresh,Nearmap,Yes,1,Pass,,Completed,,Design and slope checked
+2026-11-26 11:45:00,2026-11-26 00:00:00,Checker_02,File_351,Designer_02,Revision (sample),Nearmap,No,,,,Hold,Complex roof structure,
+2026-11-26 13:15:00,2026-11-26 00:00:00,Checker_02,File_341,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 13:30:00,2026-11-26 00:00:00,Checker_01,File_369,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-26 14:00:00,2026-11-26 00:00:00,Checker_01,File_354,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-26 15:15:00,2026-11-26 00:00:00,Checker_02,File_355,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-26 17:15:00,2026-11-26 00:00:00,Checker_02,File_356,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 17:40:00,2026-11-26 00:00:00,Checker_02,File_362,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 17:55:00,2026-11-26 00:00:00,Checker_01,File_363,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-26 18:45:00,2026-11-26 00:00:00,Checker_01,File_350,Designer_02,Fresh,Nearmap,Yes,1,Pass,,Completed,,Design and slope checked
+2026-11-26 18:45:00,2026-11-26 00:00:00,Checker_01,File_376,Designer_04,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-27 09:00:00,2026-11-27 00:00:00,Checker_01,File_380,Designer_03,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-27 09:15:00,2026-11-27 00:00:00,Checker_01,File_352,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-27 09:15:00,2026-11-27 00:00:00,Checker_01,File_366,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-27 09:30:00,2026-11-27 00:00:00,Checker_03,File_359,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-27 09:30:00,2026-11-27 00:00:00,Checker_03,File_360,Designer_01,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-27 09:30:00,2026-11-27 00:00:00,Checker_01,File_374,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-27 10:15:00,2026-11-27 00:00:00,Checker_02,File_349,Designer_01,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-27 11:25:00,2026-11-27 00:00:00,Checker_01,File_367,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-27 11:30:00,2026-11-27 00:00:00,Checker_01,File_364,Designer_01,Fresh,Vexcel,No,,Fail,Incorrect slope,Completed,,
+2026-11-27 12:00:00,2026-11-27 00:00:00,Checker_02,File_370,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-27 13:30:00,2026-11-27 00:00:00,Checker_03,File_361,Designer_05,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-27 13:30:00,2026-11-27 00:00:00,Checker_02,File_377,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-27 14:25:00,2026-11-27 00:00:00,Checker_01,File_390,Designer_05,Revision (sample),Nearmap,No,,Pass,,Completed,,
+2026-11-27 15:55:00,2026-11-27 00:00:00,Checker_01,File_392,Designer_07,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-27 16:20:00,2026-11-27 00:00:00,Checker_02,File_378,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-27 17:45:00,2026-11-27 00:00:00,Checker_01,File_388,Designer_07,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-30 09:00:00,2026-11-30 00:00:00,Checker_02,File_373,Designer_01,Fresh,Vexcel,No,,Fail,Imagery mismatch,Completed,,Design and slope checked
+2026-11-30 09:30:00,2026-11-30 00:00:00,Checker_02,File_368,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-30 10:45:00,2026-11-30 00:00:00,Checker_01,File_365,Designer_06,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-30 11:00:00,2026-11-30 00:00:00,Checker_01,File_379,Designer_01,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-30 11:00:00,2026-11-30 00:00:00,Checker_03,File_383,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-30 11:30:00,2026-11-30 00:00:00,Checker_03,File_371,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-30 11:30:00,2026-11-30 00:00:00,Checker_01,File_398,Designer_08,Revision (sample),Vexcel,No,,Pass,,Completed,,
+2026-11-30 11:45:00,2026-11-30 00:00:00,Checker_02,File_384,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-30 11:45:00,2026-11-30 00:00:00,Checker_01,File_387,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-30 12:00:00,2026-11-30 00:00:00,Checker_01,File_386,Designer_02,Fresh,Nearmap,No,,Pass,,Completed,,Design and slope checked
+2026-11-30 12:30:00,2026-11-30 00:00:00,Checker_02,File_382,Designer_04,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-30 12:30:00,2026-11-30 00:00:00,Checker_01,File_396,Designer_06,Fresh,Vexcel,No,,Pass,,Completed,,
+2026-11-30 12:30:00,2026-11-30 00:00:00,Checker_01,File_397,Designer_03,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-30 13:30:00,2026-11-30 00:00:00,Checker_01,File_381,Designer_03,Fresh,Nearmap,No,,Pass,,Completed,,
+2026-11-30 15:00:00,2026-11-30 00:00:00,Checker_02,File_407,Designer_02,Fresh,Vexcel,No,,Pass,,Completed,,Design and slope checked
+2026-11-30 16:45:00,2026-11-30 00:00:00,Checker_02,File_393,Designer_02,Fresh,Vexcel,Yes,1,Pass,,Completed,,
+2026-11-30 18:30:00,2026-11-30 00:00:00,Checker_01,File_400,Designer_08,Fresh,Nearmap,No,,Pass,,Completed,,
