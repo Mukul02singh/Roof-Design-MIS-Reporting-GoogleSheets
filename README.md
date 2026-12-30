@@ -1,4 +1,4 @@
-# Roof Design MIS Reporting — Google Sheets
+# Roof Design MIS Reporting — Google Sheets & Power BI
 
 An MIS reporting project based on a roof-design operations process, built in
 Google Sheets. Employees recorded their work through Google Forms at each
@@ -71,6 +71,36 @@ pass, fail, go on hold, or need rework.
 ## Dashboard
 
 ![Dashboard](dashboard.png)
+
+## Power BI Extension
+
+I later extended the same project into Power BI as an interactive reporting
+layer over the Google Sheets data. The original MIS work was done in Google
+Sheets; the Power BI version is my own extension to demonstrate dashboarding,
+data modelling and DAX.
+
+- Connected the three raw Google Sheets tabs through the Power BI Google
+  Sheets connector and cleaned them in Power Query
+- Built a star-schema model with Date and File dimension tables and
+  single-direction one-to-many relationships
+- Created DAX measures for total files, sent to client, hold, rework,
+  pending, completion % and stage-wise pass %
+- Added a Current Stage calculated column using `RELATEDTABLE` and `SWITCH`
+- Built four report pages: Overview, Productivity, Quality and
+  Hold & Pending, with date and current-stage slicers
+- Published the report to Microsoft Fabric / Power BI Service and configured
+  cloud refresh from Google Sheets
+
+The Power BI file is included in this repository:
+`Roof_Design_MIS_PowerBI.pbix`
+
+### Power BI Dashboard
+
+![Power BI Overview](powerbi-overview.png)
+
+![Power BI Productivity](powerbi-productivity.png)
+
+![Power BI Quality](powerbi-quality.png)
 
 ## Live Google Sheet
 
