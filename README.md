@@ -1,4 +1,4 @@
-# Roof Design MIS Reporting — Google Sheets & Power BI
+# Roof Design MIS Reporting — Google Sheets, Power BI & Fabric Lakehouse
 
 An MIS reporting project based on a roof-design operations process, built in
 Google Sheets. Employees recorded their work through Google Forms at each
@@ -101,6 +101,41 @@ The Power BI file is included in this repository:
 ![Power BI Productivity](powerbi-productivity.png)
 
 ![Power BI Quality](powerbi-quality.png)
+
+## Fabric Lakehouse Extension
+
+At production scale the process receives roughly 800–900 files a day, which
+means close to 60,000 stage entries a month in Google Sheets. A sheet-only
+setup slows down at that volume and old data has to be archived manually,
+which risks losing reporting history. To solve this, I extended the project
+into Microsoft Fabric with a full automated data pipeline:
+
+```text
+Google Form → Google Sheet → Dataflow Gen2 → Staging Tables
+            → MERGE Notebook → Lakehouse → Semantic Model → Power BI
+```
+
+- **Dataflow Gen2** loads the three Google Sheets tabs into staging tables
+  (`stg_designing`, `stg_stage1`, `stg_stage2`) in a Fabric Lakehouse
+- A **Spark SQL notebook** runs `MERGE` statements that insert only new
+  entries and update changed ones, matched on File ID + stage timestamp —
+  an incremental load with watermark logic, so re-running never creates
+  duplicates
+- A **Data Pipeline** runs the Dataflow first and the MERGE notebook after
+  it, on a daily 8:00 AM (Asia/Kolkata) schedule
+- The **semantic model** is built directly on the Lakehouse tables with
+  Date and File dimension tables, single-direction one-to-many
+  relationships and DAX measures for the same KPIs as the Sheets dashboard
+  (total, sent, hold, rework, pending, completion %)
+- Because history lives in the Lakehouse, old rows can be archived out of
+  the Google Sheet without losing them from reporting
+
+The duplicate test was verified by running the MERGE twice: row counts
+stayed unchanged at 422 / 373 / 313.
+
+> The Lakehouse pipeline is my own extension built on sample data to
+> demonstrate scalable architecture. The original MIS work was done in
+> Google Sheets.
 
 ## Live Google Sheet
 
